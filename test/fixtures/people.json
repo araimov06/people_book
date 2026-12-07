@@ -1,0 +1,160 @@
+{
+  "results": [
+    {
+      "name": {
+        "title": "Ms",
+        "first": "Amelia",
+        "last": "Clarke"
+      },
+      "location": {
+        "street": {
+          "number": 12,
+          "name": "Main Street"
+        },
+        "city": "Leeds",
+        "state": "X",
+        "country": "United Kingdom",
+        "postcode": "LS1 4AP",
+        "coordinates": {
+          "latitude": "-69.8246",
+          "longitude": "134.8719"
+        },
+        "timezone": {
+          "offset": "+0:00",
+          "description": "UTC"
+        }
+      },
+      "email": "amelia.clarke@example.com",
+      "login": {
+        "uuid": "11111111-aaaa-4aaa-8aaa-000000000001",
+        "username": "useramelia",
+        "password": "x",
+        "salt": "s",
+        "md5": "m",
+        "sha1": "s1",
+        "sha256": "s2"
+      },
+      "dob": {
+        "date": "1990-03-14T09:20:11.000Z",
+        "age": 36
+      },
+      "phone": "01234 567890",
+      "id": {
+        "name": "X",
+        "value": "AB123456C"
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/36.jpg",
+        "medium": "m",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/36.jpg"
+      },
+      "nat": "GB"
+    },
+    {
+      "name": {
+        "title": "Ms",
+        "first": "Lucas",
+        "last": "Bernard"
+      },
+      "location": {
+        "street": {
+          "number": 12,
+          "name": "Main Street"
+        },
+        "city": "Lyon",
+        "state": "X",
+        "country": "France",
+        "postcode": "69003",
+        "coordinates": {
+          "latitude": "45.7640",
+          "longitude": "4.8357"
+        },
+        "timezone": {
+          "offset": "+0:00",
+          "description": "UTC"
+        }
+      },
+      "email": "lucas.bernard@example.com",
+      "login": {
+        "uuid": "11111111-aaaa-4aaa-8aaa-000000000002",
+        "username": "userlucas",
+        "password": "x",
+        "salt": "s",
+        "md5": "m",
+        "sha1": "s1",
+        "sha256": "s2"
+      },
+      "dob": {
+        "date": "1985-11-02T17:45:00.000Z",
+        "age": 41
+      },
+      "phone": "01234 567890",
+      "id": {
+        "name": "X",
+        "value": null
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/41.jpg",
+        "medium": "m",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/41.jpg"
+      },
+      "nat": "FR"
+    },
+    {
+      "name": {
+        "title": "Ms",
+        "first": "Emma",
+        "last": "Jensen"
+      },
+      "location": {
+        "street": {
+          "number": 12,
+          "name": "Main Street"
+        },
+        "city": "Aarhus",
+        "state": "X",
+        "country": "Denmark",
+        "postcode": "8000",
+        "coordinates": {
+          "latitude": "56.1629",
+          "longitude": "10.2039"
+        },
+        "timezone": {
+          "offset": "+0:00",
+          "description": "UTC"
+        }
+      },
+      "email": "emma.jensen@example.com",
+      "login": {
+        "uuid": "11111111-aaaa-4aaa-8aaa-000000000003",
+        "username": "useremma",
+        "password": "x",
+        "salt": "s",
+        "md5": "m",
+        "sha1": "s1",
+        "sha256": "s2"
+      },
+      "dob": {
+        "date": "1998-07-23T04:05:30.000Z",
+        "age": 28
+      },
+      "phone": "01234 567890",
+      "id": {
+        "name": "X",
+        "value": "230798-1234"
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/28.jpg",
+        "medium": "m",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/28.jpg"
+      },
+      "nat": "DK"
+    }
+  ],
+  "info": {
+    "seed": "lab12",
+    "results": 3,
+    "page": 1,
+    "version": "1.4"
+  }
+}
